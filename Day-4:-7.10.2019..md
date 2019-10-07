@@ -1,0 +1,1 @@
+Great rigging and animating video: https://www.youtube.com/watch?v=e6z4C63l0tc
