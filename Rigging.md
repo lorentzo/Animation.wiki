@@ -1,0 +1,1 @@
+Very good source for learning rigging in Blender 2.8.: https://www.youtube.com/watch?v=nlT9rYcIRzU
