@@ -1,0 +1,1 @@
+Very good source for learning animation Blender 2.8.: https://www.youtube.com/watch?v=zp6kCe5Kmf4
