@@ -10,6 +10,10 @@ Welcome to the Animation wiki!
 * [Day #3 (03.10.2019)](https://github.com/lorentzo/Animation/wiki/Day-%233-(03.10.2019.))
 * [Day #4 (07.10.2019)](https://github.com/lorentzo/Animation/wiki/Day-4:-7.10.2019.)
 
+## Pipeline steps learning
+* [Rigging](https://github.com/lorentzo/Animation/wiki/Rigging)
+* [Animation](https://github.com/lorentzo/Animation/wiki/Animation)
+
 ## Resources
 * [Animation filmmaking overview](https://github.com/lorentzo/Animation/wiki/Animation-Filmmaking-overview-resources)
 
