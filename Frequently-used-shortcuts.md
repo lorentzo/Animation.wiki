@@ -5,3 +5,7 @@
 ## Object manipulation in modelling mode
 * "G" -- grab an object. Good combination with X, Y, Z to move it in certain axis.
 * "R" -- rotate an object. Good combination with X, Y, Z to rotate it in certain axis.
+
+## Object-object configuration
+* SHIFT + LEFT CLICK -- to select more object
+* CTRL + P -- parenting. First select child, then SHIFT + LEFT CLICK to select parent. Then CTRL + P create parent-child relationship.
