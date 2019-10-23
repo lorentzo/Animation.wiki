@@ -1,5 +1,6 @@
 ## Viewport
 * "`" -- opens wheel for changing view in viewport (camera view, selected view, ...)
+  * if camera view is selected, then by checking lock camera to view is moving camera s we move the view!
 * "Z" -- opens wheel for changing wireframe, rendered, solid, look dev 
 
 ## Object manipulation in modelling mode
