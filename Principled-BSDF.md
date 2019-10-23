@@ -4,6 +4,8 @@ Main source: https://www.youtube.com/watch?v=4H5W6C_Mbck
 
 Principled BSDF was created in Disney: https://disney-animation.s3.amazonaws.com/library/s2012_pbs_disney_brdf_notes_v2.pdf
 
+IDEA: Principled BSDF should be configurable so ANY material can be created.
+
 ### Intro:
 
 #### Fresnel
