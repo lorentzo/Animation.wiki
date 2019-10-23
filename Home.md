@@ -11,6 +11,7 @@ Welcome to the Animation wiki!
 * [Day #4 (07.10.2019)](https://github.com/lorentzo/Animation/wiki/Day-4:-7.10.2019.)
 
 ## Pipeline steps learning
+* [Modelling](https://github.com/lorentzo/Animation/wiki/Modelling)
 * [Rigging](https://github.com/lorentzo/Animation/wiki/Rigging)
 * [Animation](https://github.com/lorentzo/Animation/wiki/Animation)
 
