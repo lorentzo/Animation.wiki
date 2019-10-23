@@ -4,9 +4,10 @@
   * Or position the view and ALT + CTRL + NUMPAD0 to move camera to that view
 * "Z" -- opens wheel for changing wireframe, rendered, solid, look dev 
 
-## Object manipulation in modelling mode
+## Object manipulation 
 * "G" -- grab an object. Good combination with X, Y, Z to move it in certain axis.
 * "R" -- rotate an object. Good combination with X, Y, Z to rotate it in certain axis.
+* (EDIT MODE) RIGHT CLICK on object for subdivision, smooth/flat shading.
 
 ## Object-object configuration
 * SHIFT + LEFT CLICK -- to select more object
