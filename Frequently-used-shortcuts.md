@@ -1,6 +1,7 @@
 ## Viewport
 * "`" -- opens wheel for changing view in viewport (camera view, selected view, ...)
   * if camera view is selected, then by checking lock camera to view is moving camera s we move the view!
+  * Or position the view and ALT + CTRL + NUMPAD0 to move camera to that view
 * "Z" -- opens wheel for changing wireframe, rendered, solid, look dev 
 
 ## Object manipulation in modelling mode
@@ -10,3 +11,7 @@
 ## Object-object configuration
 * SHIFT + LEFT CLICK -- to select more object
 * CTRL + P -- parenting. First select child, then SHIFT + LEFT CLICK to select parent. Then CTRL + P create parent-child relationship.
+
+## Panels
+* "t"
+* "n"
