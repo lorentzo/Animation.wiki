@@ -85,6 +85,29 @@ Animating the models using the rigged puppet.
 
 Good software: Blender
 
+#### 1. Reference video
+Find or create a video of action you are animating.
+
+#### 2. Posing
+
+Create key poses of a reference video. Key poses are most important poses in video. These poses convey story of the shot.
+
+#### 3. Blocking
+
+Break down the movement from each pose to the next by adding "in betweens" (also known as breakdown poses or passing poses). These are the poses that connect the key poses. We'll keep adding more poses until the movement looks as good as it could, while still staying in stepped mode. Stepped mode is when you don’t allow computer interpolation between poses, which results in a very choppy/blocky motion.
+
+#### 4. Splining 
+
+It’s the process in which you convert the interpolation of the keys from stepped to spline. You make the computer connect the movement between each of your poses, and that makes the movement look smoother. That’s why the better the blocking is – the better the splined version is going to look.
+
+#### 5. Smoothing and offset
+
+We need to clean up all the curves and make sure the movement looks smooth. It’s also a good idea to offset some of the actions so it doesn’t look so ‘stop and start’, as if the character is doing the entire motion at once.
+
+#### 6. Adding life
+
+In this step we add small imperfections that bring life to the character.
+
 ## Materials, Light, Render.
 
 Good software: Blender, Cycles, Appleseed
