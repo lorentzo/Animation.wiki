@@ -12,6 +12,11 @@
 ## Object-object configuration
 * SHIFT + LEFT CLICK -- to select more object
 * CTRL + P -- parenting. First select child, then SHIFT + LEFT CLICK to select parent. Then CTRL + P create parent-child relationship.
+* ALT + P -- clear parenting. Select object and ALT + P to remove parenting from that object.
+* CTRL + J -- connect object. Slect one object, and another and then CTRL + J to create one object from these two.
+
+## Modifiers
+* select vertex/handle in edit mode and CTRL + H to add hook modifier
 
 ## Panels
 * "t"
