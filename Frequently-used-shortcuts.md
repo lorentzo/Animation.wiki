@@ -3,6 +3,7 @@
   * if camera view is selected, then by checking lock camera to view is moving camera s we move the view!
   * Or position the view and ALT + CTRL + NUMPAD0 to move camera to that view
 * "Z" -- opens wheel for changing wireframe, rendered, solid, look dev 
+* SHIFT + Z -- cursor to... wheel
 
 ## Object manipulation 
 * "G" -- grab an object. Good combination with X, Y, Z to move it in certain axis.
