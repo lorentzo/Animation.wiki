@@ -23,5 +23,6 @@ Inspiration: https://www.blendernation.com/2019/10/08/adding-tree-roots-in-blend
 * Select tree and roots, convert to mesh (object -> convert to mesh from curve)
 * Select tree and roots and merge them in one object (CTRL + J)
 
-### Reference image
+### Reference image and blender file
+https://github.com/lorentzo/Animation/blob/master/resources/wiki/modeling/tree/tree.blend
 ![](https://github.com/lorentzo/Animation/blob/master/resources/wiki/modeling/tree/reference.png)
