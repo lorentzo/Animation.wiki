@@ -1,3 +1,5 @@
+Inspiration: https://www.blendernation.com/2019/10/08/adding-tree-roots-in-blender-2-80/
+
 ### 1. Creating irregular sphere landscape
 
 * CTRL + A, add ico sphere
