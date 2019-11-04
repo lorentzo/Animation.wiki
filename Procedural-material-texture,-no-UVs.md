@@ -27,4 +27,10 @@ To create procedural `normal`, which is varying on objects' position we should f
 * Noise texture (color) -> Bump (height)
 * Bump (Normal) -> Principled BRDF (Normal)
 
+Nodes:
+![](https://github.com/lorentzo/Animation/blob/master/resources/wiki/materials/procedural_texture/procedural_texture_nodes.png)
+
+Result:
+![](https://github.com/lorentzo/Animation/blob/master/resources/wiki/materials/procedural_texture/reference.png)
+
 **NOTE:** when scaling the object, the details of texture are also scaled. To avoid this set current scale to (1.0, 1.0, 1.0) by selecting object and CTRL + A (for opening apply menu) and select scale.
