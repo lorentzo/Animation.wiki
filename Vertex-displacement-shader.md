@@ -30,7 +30,13 @@ Both methods are dependent on:
 
 **NOTE:** if image is used as texture for displacement, UV texture coordinates and UV mapping should be used. 
 
-Result:
+#### Result
+
+Project:
+https://github.com/lorentzo/Animation/blob/master/resources/wiki/materials/surface_displacement/displacement_modifier/displacement_modifier.blend
+
+Reference:
+![](https://github.com/lorentzo/Animation/blob/master/resources/wiki/materials/surface_displacement/displacement_modifier/reference.png)
 
 ### Example of surface displacement using displacement node.
 
