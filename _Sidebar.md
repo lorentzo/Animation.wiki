@@ -22,6 +22,8 @@
 
 [Rendering](https://github.com/lorentzo/Animation/wiki/Rendering)
 
+[Light](https://github.com/lorentzo/Animation/wiki/Light)
+
 ***
 
 [Frequently used shortcuts](https://github.com/lorentzo/Animation/wiki/Frequently-used-shortcuts)
