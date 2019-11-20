@@ -16,6 +16,7 @@ Welcome to the Animation wiki!
 * [Animation](https://github.com/lorentzo/Animation/wiki/Animation)
 * [Materials](https://github.com/lorentzo/Animation/wiki/Materials)
 * [Rendering](https://github.com/lorentzo/Animation/wiki/Rendering)
+* [Light](https://github.com/lorentzo/Animation/wiki/Light)
 
 ## Blender Misc.
 * [Frequently used shortcuts](https://github.com/lorentzo/Animation/wiki/Frequently-used-shortcuts)
