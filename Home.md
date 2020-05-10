@@ -5,6 +5,7 @@
 * [Trees#1 2019](https://github.com/lorentzo/Animation/wiki/Modelling-tree-only-with-branches.)
 * [Trees#2 2019](https://github.com/lorentzo/Animation/wiki/Tree-with-roots-aligning-to-irregular-surface)
 * [Sci-fi triangles in HDR (10.5.2020)](https://github.com/lorentzo/Animation/wiki/HDR-scifi-triangles)
+* [Sci-fi triangles, HDRI, video (10.5.2020)](https://github.com/lorentzo/Animation/wiki/Sci-fi-triangles-HDRI-video)
 
 ## Older Notes
 * [Animation filmmaking pipeline overview](https://github.com/lorentzo/Animation/wiki/Animation-filmmaking-pipeline)
