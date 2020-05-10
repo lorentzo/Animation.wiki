@@ -1,0 +1,24 @@
+## Intro
+* Expanding this: https://github.com/lorentzo/Animation/wiki/HDR-scifi-triangles
+* Idea: use particle system where particles are glass triangles.
+
+## Development
+* Geometry:
+  * Model one triangle which is a base for a particle.
+  * Add mesh which is a parent for particle system (it is not rendered)
+  * Add an emitter particle system
+    * number, rotation, the randomness of particles
+* Material:
+  * Add glass BRDF to the base triangle
+    * 0 roughness, IOR close to 1, gold color
+* Light:
+  * Use HDRI (HDRI haven) background same as in the https://github.com/lorentzo/Animation/wiki/HDR-scifi-triangles
+* EEVEE renderer
+  * bloom, screen-space reflections
+  * render animation
+
+## Results
+
+## Further work
+* Investigate bloom
+* Investigate screen space reflections
