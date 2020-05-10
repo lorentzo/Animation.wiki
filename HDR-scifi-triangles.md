@@ -25,7 +25,7 @@ Elements and concepts:
 * Camera.
   * Orientating towards most light-emitting part of the HDRI.
 * Rendering via Blender EEVEE.
-  * Rendering options: bloom, screen-space reflections.
+  * Rendering options: bloom ([technical](https://learnopengl.com/Advanced-Lighting/Bloom), screen-space reflections.
 
 ## Scene
 ![](https://github.com/lorentzo/Animation/blob/master/resources/wiki/sci-fi-triangles-hdri/final.png)
