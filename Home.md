@@ -4,7 +4,7 @@
 * [Geometry and displacement](https://github.com/lorentzo/Animation/wiki/Displacement)
 * [Trees#1](https://github.com/lorentzo/Animation/wiki/Modelling-tree-only-with-branches.)
 * [Trees#2](https://github.com/lorentzo/Animation/wiki/Tree-with-roots-aligning-to-irregular-surface)
-* [Sci-fi triangles in HDR](https://github.com/lorentzo/Animation/wiki/HDR-scifi-triangles)
+* [Sci-fi triangles in HDR (10.5.2020)](https://github.com/lorentzo/Animation/wiki/HDR-scifi-triangles)
 
 ## Older Notes
 * [Animation filmmaking pipeline overview](https://github.com/lorentzo/Animation/wiki/Animation-filmmaking-pipeline)
