@@ -18,7 +18,13 @@
   * render animation
 
 ## Results
-
+Several frames:
+![](https://github.com/lorentzo/Animation/blob/master/resources/wiki/sci-fi-triangles-hdri-video/0006.png)
+![](https://github.com/lorentzo/Animation/blob/master/resources/wiki/sci-fi-triangles-hdri-video/0012.png)
+![](https://github.com/lorentzo/Animation/blob/master/resources/wiki/sci-fi-triangles-hdri-video/0016.png)
+![](https://github.com/lorentzo/Animation/blob/master/resources/wiki/sci-fi-triangles-hdri-video/0023.png)
+![](https://github.com/lorentzo/Animation/blob/master/resources/wiki/sci-fi-triangles-hdri-video/0045.png)
+![](https://github.com/lorentzo/Animation/blob/master/resources/wiki/sci-fi-triangles-hdri-video/0065.png)
 ## Further work
 * Investigate bloom
 * Investigate screen space reflections
