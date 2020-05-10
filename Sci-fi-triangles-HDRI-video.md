@@ -30,3 +30,5 @@ Several frames:
 ## Further work
 * Investigate bloom
 * Investigate screen space reflections
+* Camera movement
+* Particles fall on
