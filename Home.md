@@ -1,7 +1,11 @@
 ## Scenes
+* [HDR](https://github.com/lorentzo/Animation/wiki/HDRI-image-as-background-and-some-additional-modifiers)
+* [Procedural material](https://github.com/lorentzo/Animation/wiki/Procedural-material-texture,-no-UVs)
+* [Geometry and displacement](https://github.com/lorentzo/Animation/wiki/Displacement)
+* [Trees#1](https://github.com/lorentzo/Animation/wiki/Modelling-tree-only-with-branches.)
+* [Trees#2](https://github.com/lorentzo/Animation/wiki/Tree-with-roots-aligning-to-irregular-surface)
 
-
-## Older Posts
+## Older Notes
 * [Animation filmmaking pipeline overview](https://github.com/lorentzo/Animation/wiki/Animation-filmmaking-pipeline)
 * [Blender Journal (animation and rigging) Day #1 (30.9.2019.)](https://github.com/lorentzo/Animation/wiki/Day-%231-(30.9.2019.))
 * [Blender Journal (animation and rigging) Day #2 (01.10.2019)](https://github.com/lorentzo/Animation/wiki/Day-%232-(01.10.2019.))
