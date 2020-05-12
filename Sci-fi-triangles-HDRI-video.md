@@ -4,7 +4,7 @@
 
 ## Development
 * Geometry:
-  * Model one triangle which is a base for a particle.
+  * Model one triangle (extrude triangle) which is a base for a particle.
   * Add mesh which is a parent for particle system (it is not rendered)
   * Add an emitter particle system
     * number, rotation, the randomness of particles
